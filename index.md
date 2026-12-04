@@ -3,7 +3,7 @@ layout: home
 
 ---
 
-English | [日本語](/ja/)
+<p>English &nbsp; / &nbsp; <a href="/ja/">日本語</a></p>
 
 A student of Japanese politics, political behavior, party competition, and public opinion.
 
