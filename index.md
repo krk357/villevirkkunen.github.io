@@ -2,8 +2,6 @@
 layout: home
 ---
 
-## About:
-
 A student of Japanese politics, political behavior, party competition, and public opinion.
 
 University of Turku, Finland
