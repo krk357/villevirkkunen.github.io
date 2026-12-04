@@ -14,7 +14,7 @@ Thesis: Gender, Environmental Attitudes, and Don’t Know Responses in Japan (ht
 
 ## Experience
 
-Department Intern, Department of Political Science, University of Turku (September 2026–March 2027).
+Department Intern, Department of Political Science, University of Turku (September 2026 - March 2027).
 
 ## Contact
 
