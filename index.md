@@ -1,5 +1,6 @@
 ---
 layout: home
+English | [日本語](/ja/)
 ---
 
 A student of Japanese politics, political behavior, party competition, and public opinion.
