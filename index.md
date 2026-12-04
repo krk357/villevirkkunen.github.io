@@ -6,12 +6,16 @@ A student of Japanese politics, political behavior, party competition, and publi
 
 University of Turku, Finland
 
-## Research:
+## Research
 
-Same Preferences, Different Responses? Gender and Environmental Attitudes in Japan *Under review.*
+Same Preferences, Different Responses? Gender and Environmental Attitudes in Japan **Under review.**
 
 Thesis: Gender, Environmental Attitudes, and Don’t Know Responses in Japan (https://urn.fi/URN:NBN:fi-fe20261007132468)
 
-## Contact:
+## Experience
+
+Department Intern, Department of Political Science, University of Turku (September 2026–March 2027).
+
+## Contact
 
 ville.a.virkkunen@utu.fi
